@@ -102,6 +102,13 @@ const pages: Record<string, string> = {
   'wk.a4p': 'Nous défendons des environnements, des communications et des possibilités accessibles dès la conception. Nous encourageons la participation significative des personnes en situation de handicap à la planification, au leadership et à l’évaluation.',
   'wk.a5p': 'Nous soutenons des approches culturellement adaptées au mieux-être mental, au lien social, à la prévention, au soutien précoce et à l’orientation communautaire. Nous reconnaissons que le bien-être est façonné par le revenu, le logement, l’emploi, la sécurité, la discrimination et l’appartenance.',
   'wk.a6p': 'Nous réunissons les membres de la communauté et les décideurs, élaborons des ressources pratiques, partageons des données probantes, renforçons la capacité institutionnelle et appuyons l’amélioration des politiques et des pratiques qui peuvent se poursuivre au-delà d’un seul projet.',
+  'wk.a1n': 'Anchor : leadership des femmes · Ark Tech au féminin · Ark Leaders civiques',
+  'wk.a2n': 'L’ARK des titres de compétences · Ark Accueil pour les nouveaux arrivants',
+  'wk.a3n': 'Ark Navigators : mentorat jeunesse · Ark Filles en essor',
+  'wk.a4n': 'Open Deck : ateliers d’accessibilité',
+  'wk.a5n': 'Ark Garde-manger · Calm Waters : mieux-être · Safe Harbour : aînés',
+  'wk.a6n': 'Festival Deux Rives · tables rondes communautaires',
+  'wk.progs': 'Programmes',
   'wk.cta.h': 'Découvrir l’ensemble de notre travail.',
   'wk.cta.p': 'Voyez l’initiative qui réunit ces domaines et la façon dont nous mesurons le changement.',
 

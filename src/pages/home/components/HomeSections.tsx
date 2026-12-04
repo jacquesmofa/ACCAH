@@ -59,7 +59,7 @@ export function AboutIntro() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('hm.about.alt')} title="African and Canadian Community Ark of Hope" loading="lazy" decoding="async"
-            src="https://readdy.ai/api/search-image?query=Cinematic%20photograph%20of%20women%20of%20different%20ages%20and%20backgrounds%20seated%20around%20a%20wooden%20table%20in%20a%20bright%20sunlit%20community%20hall%2C%20notebooks%20and%20tea%20cups%2C%20warm%20golden%20window%20light%2C%20deep%20teal%20walls%2C%20dignified%20editorial%20documentary%20style%2C%20calm%20and%20welcoming%20atmosphere&width=1200&height=900&seq=home-about-02&orientation=landscape" />
+            src="https://images.pexels.com/photos/7491012/pexels-photo-7491012.jpeg?auto=compress&cs=tinysrgb&w=1600" />
           <figcaption className="media-quote">{t('hm.about.cap')}</figcaption>
         </figure>
       </div>
@@ -187,7 +187,7 @@ export function ArkTeaser() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('ar.alt2')} title="The Credentials ARK" loading="lazy" decoding="async"
-            src="https://readdy.ai/api/search-image?query=Cinematic%20photograph%20of%20a%20bilingual%20advisory%20circle%20of%20African%20and%20Canadian%20women%20around%20a%20wooden%20table%20reviewing%20documents%2C%20warm%20golden%20window%20light%2C%20deep%20teal%20shadows%2C%20calm%20editorial%20composition%2C%20community%20hall%20setting&width=1200&height=900&seq=home-ark-01&orientation=landscape" />
+            src="https://images.pexels.com/photos/8424584/pexels-photo-8424584.jpeg?auto=compress&cs=tinysrgb&w=1600" />
           <figcaption className="media-quote">{t('ar.a2')}</figcaption>
         </figure>
       </div>
@@ -201,7 +201,7 @@ export function ClosingCta() {
     <section className="panel" data-side="bottom" id="join">
       <img className="panel-bg" data-parallax="0.32" width={2400} height={1350} loading="lazy" decoding="async"
         alt="A lit community hall beside still water at blue hour" title="Join Ark of Hope"
-        src="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20small%20wooden%20community%20hall%20with%20warm%20glowing%20windows%20beside%20a%20calm%20lake%20at%20blue%20hour%2C%20building%20in%20the%20upper%20half%20of%20the%20frame%2C%20lower%20third%20dark%20still%20water%20and%20shadow%2C%20deep%20teal%20sky%2C%20honey%20gold%20reflections&width=2400&height=1350&seq=ark-involve-05&orientation=landscape" />
+        src="https://images.pexels.com/photos/10111006/pexels-photo-10111006.jpeg?auto=compress&cs=tinysrgb&w=1600" />
       <div className="panel-veil"></div>
       <div className="panel-copy" data-parallax="-0.08">
         <p className="stamp" data-reveal>{t('hm.close.eyebrow')}</p>

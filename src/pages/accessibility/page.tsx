@@ -11,7 +11,7 @@ export default function AccessibilityPage() {
         stamp={t('ac.stamp')}
         title={t('ac.h1')}
         sub={t('ac.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20gentle%20shoreline%20with%20calm%20shallow%20water%20and%20smooth%20stones%20leading%20inward%2C%20soft%20dusk%20light%2C%20deep%20teal%20water%20and%20warm%20golden%20reflections%2C%20welcoming%20minimal%20landscape%20photography&width=2000&height=1125&seq=page-access-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/149580/pexels-photo-149580.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('ac.alt')}
       />
 

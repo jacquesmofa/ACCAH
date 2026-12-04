@@ -14,7 +14,7 @@ export default function ArkPage() {
         tag={t('ar.badge')}
         title={t('ar.h1')}
         sub={t('ar.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20confident%20internationally%20trained%20African%20woman%20professional%20holding%20a%20diploma%20folder%20in%20a%20modern%20office%20at%20dusk%2C%20warm%20amber%20desk%20lamp%20glow%2C%20deep%20teal%20shadows%20filling%20the%20left%20half%2C%20quiet%20dignified%20mood%2C%20editorial%20style&width=2000&height=1125&seq=page-ark-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/8154525/pexels-photo-8154525.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('ar.alt')}
       >
         <Link className="cta" to="/get-involved#experience-form">{t('ar.cta1')} <i className="ri-arrow-right-line"></i></Link>
@@ -30,7 +30,7 @@ export default function ArkPage() {
           </div>
           <figure className="media-frame m-0" data-reveal>
             <img width={1200} height={900} alt={t('ar.alt')} title={t('ar.h1')} loading="lazy" decoding="async"
-              src="https://readdy.ai/api/search-image?query=Cinematic%20photograph%20of%20an%20African%20woman%20professional%20reviewing%20credential%20documents%20and%20a%20laptop%20at%20a%20warm%20lit%20desk%20in%20the%20evening%2C%20teal%20wall%20behind%2C%20gold%20lamp%2C%20determined%20quiet%20expression%2C%20editorial%20documentary%20style&width=1200&height=900&seq=page-ark-challenge-02&orientation=landscape" />
+              src="https://images.pexels.com/photos/1181738/pexels-photo-1181738.jpeg?auto=compress&cs=tinysrgb&w=1600" />
           </figure>
         </div>
       </section>
@@ -45,7 +45,7 @@ export default function ArkPage() {
           </div>
           <figure className="media-frame m-0" data-reveal>
             <img width={1200} height={900} alt={t('ar.alt2')} title={t('ar.a2')} loading="lazy" decoding="async"
-              src="https://readdy.ai/api/search-image?query=Cinematic%20photograph%20of%20a%20bilingual%20advisory%20circle%20of%20African%20and%20Canadian%20women%20around%20a%20wooden%20table%20reviewing%20printed%20documents%2C%20warm%20golden%20window%20light%2C%20deep%20teal%20shadows%2C%20attentive%20listening%2C%20editorial%20documentary%20photography&width=1200&height=900&seq=page-ark-circle-02&orientation=landscape" />
+              src="https://images.pexels.com/photos/5990031/pexels-photo-5990031.jpeg?auto=compress&cs=tinysrgb&w=1600" />
             <figcaption className="media-quote">{t('ar.a2')}</figcaption>
           </figure>
         </div>

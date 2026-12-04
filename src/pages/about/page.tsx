@@ -14,7 +14,7 @@ export default function AboutPage() {
         stamp={t('ab.stamp')}
         title={t('ab.h1')}
         sub={t('ab.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20diverse%20group%20of%20African%20and%20Canadian%20community%20members%20gathered%20in%20a%20sunlit%20hall%20listening%20to%20a%20speaker%2C%20warm%20golden%20window%20light%2C%20deep%20teal%20shadows%20in%20the%20left%20third%2C%20editorial%20documentary%20style%2C%20calm%20and%20dignified%20atmosphere&width=2000&height=1125&seq=page-about-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/1181621/pexels-photo-1181621.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('ab.alt')}
       >
         <Link className="cta" to="/work">{t('nav.work')} <i className="ri-arrow-right-line"></i></Link>
@@ -35,7 +35,7 @@ export default function AboutPage() {
           </div>
           <figure className="media-frame m-0" data-reveal>
             <img width={1200} height={900} alt={t('ab.alt')} title="Ark of Hope community" loading="lazy" decoding="async"
-              src="https://readdy.ai/api/search-image?query=Candid%20cinematic%20photograph%20of%20two%20women%20of%20African%20descent%20in%20conversation%20at%20a%20community%20table%20with%20notebooks%20and%20tea%2C%20warm%20side%20light%2C%20deep%20teal%20wall%20behind%2C%20soft%20focus%20background%2C%20human%20and%20approachable%20documentary%20style&width=1200&height=900&seq=page-about-portrait-02&orientation=landscape" />
+              src="https://images.pexels.com/photos/1181708/pexels-photo-1181708.jpeg?auto=compress&cs=tinysrgb&w=1600" />
             <figcaption className="media-quote">{t('brand.full')}</figcaption>
           </figure>
         </div>

@@ -30,7 +30,7 @@ export default function ContactPage() {
         tag={t('cn.lead')}
         title={t('cn.h1')}
         sub={t('cn.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20calm%20dark%20teal%20water%20at%20dusk%20with%20a%20thin%20line%20of%20honey%20gold%20light%20on%20the%20horizon%2C%20vast%20empty%20sky%20and%20gentle%20ripples%2C%20soft%20atmospheric%20haze%2C%20minimal%20contemplative%20seascape&width=2000&height=1125&seq=page-contact-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/149549/pexels-photo-149549.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('cn.alt')}
       >
         <a className="cta" href={`mailto:${FORM_EMAIL}`}>{t('form.email')} <i className="ri-mail-line"></i></a>

@@ -11,7 +11,7 @@ export default function InvolvedPage() {
         stamp={t('iv.stamp')}
         title={t('iv.h1')}
         sub={t('iv.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20volunteers%20setting%20up%20chairs%20and%20tables%20in%20a%20glowing%20community%20hall%20before%20an%20evening%20gathering%2C%20warm%20golden%20lamp%20light%2C%20deep%20teal%20shadows%2C%20welcoming%20atmosphere%2C%20editorial%20documentary%20style&width=2000&height=1125&seq=page-involved-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/8033970/pexels-photo-8033970.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('iv.alt')}
       />
 

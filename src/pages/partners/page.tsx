@@ -14,7 +14,7 @@ export default function PartnersPage() {
         stamp={t('pt.stamp')}
         title={t('pt.h1')}
         sub={t('pt.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20cross-sector%20working%20session%20with%20diverse%20professionals%20around%20a%20long%20table%20covered%20in%20documents%20and%20coffee%20cups%2C%20warm%20golden%20light%20through%20large%20windows%2C%20deep%20teal%20shadows%2C%20collaborative%20focused%20atmosphere%2C%20editorial%20style&width=2000&height=1125&seq=page-partners-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/7647927/pexels-photo-7647927.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('pt.alt')}
       >
         <a className="cta" href="#partner-form">{t('pt.cta')} <i className="ri-arrow-down-line"></i></a>

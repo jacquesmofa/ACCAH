@@ -15,7 +15,7 @@ export default function NewsPage() {
         stamp={t('nw.stamp')}
         title={t('nw.h1')}
         sub={t('nw.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20hands%20arranging%20printed%20bilingual%20resources%20and%20booklets%20on%20a%20wooden%20community%20table%2C%20warm%20golden%20afternoon%20light%2C%20deep%20teal%20shadows%2C%20editorial%20still%20life%20with%20human%20presence&width=2000&height=1125&seq=page-news-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/8439676/pexels-photo-8439676.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('nw.alt')}
       />
 

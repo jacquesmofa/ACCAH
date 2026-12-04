@@ -14,7 +14,7 @@ export default function ImpactPage() {
         stamp={t('im.stamp')}
         title={t('im.h1')}
         sub={t('im.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20a%20community%20co-design%20workshop%20with%20diverse%20participants%20placing%20paper%20notes%20on%20a%20wall%2C%20warm%20golden%20side%20light%2C%20deep%20teal%20shadows%2C%20hands%20and%20notes%20in%20focus%2C%20editorial%20documentary%20style&width=2000&height=1125&seq=page-impact-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/6248963/pexels-photo-6248963.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('im.alt')}
       >
         <Link className="cta" to="/work">{t('nav.work')} <i className="ri-arrow-right-line"></i></Link>

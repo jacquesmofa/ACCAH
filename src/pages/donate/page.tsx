@@ -19,7 +19,7 @@ export default function DonatePage() {
         stamp={t('dn.stamp')}
         title={t('dn.h1')}
         sub={t('dn.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20warm%20golden%20light%20falling%20across%20empty%20wooden%20chairs%20in%20a%20quiet%20community%20hall%20at%20dusk%2C%20soft%20dust%20in%20the%20air%2C%20deep%20teal%20shadows%20in%20the%20corners%2C%20hopeful%20contemplative%20mood%2C%20editorial%20photography&width=2000&height=1125&seq=page-donate-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/8033970/pexels-photo-8033970.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('dn.alt')}
       >
         <a className="cta" href="#donation-form">{t('dn.cta')} <i className="ri-arrow-down-line"></i></a>

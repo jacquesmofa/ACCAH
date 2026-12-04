@@ -102,6 +102,13 @@ const pages: Record<string, string> = {
   'wk.a4p': 'We advocate for environments, communications and opportunities that are accessible by design. We encourage the meaningful participation of persons with disabilities in planning, leadership and evaluation.',
   'wk.a5p': 'We support culturally responsive approaches to mental wellness, social connection, prevention, early support and community navigation. We recognize that well-being is shaped by income, housing, employment, safety, discrimination and belonging.',
   'wk.a6p': 'We convene community members and decision-makers, develop practical resources, share evidence, strengthen institutional capacity and support policy and practice improvements that can continue beyond a single project.',
+  'wk.a1n': 'Anchor Women Leadership · Ark Tech Women · Ark Civic Leaders',
+  'wk.a2n': 'The Credentials ARK · Ark Welcome newcomer support',
+  'wk.a3n': 'Ark Navigators youth mentorship · Ark Girls Rising',
+  'wk.a4n': 'Open Deck accessibility workshops',
+  'wk.a5n': 'Ark Pantry · Calm Waters Wellness · Safe Harbour Seniors',
+  'wk.a6n': 'Two Shores Festival · community roundtables',
+  'wk.progs': 'Programs',
   'wk.cta.h': 'Explore the wider work.',
   'wk.cta.p': 'See the initiative that brings these areas together, and how we measure change.',
 

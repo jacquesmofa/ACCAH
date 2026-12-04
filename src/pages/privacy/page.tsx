@@ -11,7 +11,7 @@ export default function PrivacyPage() {
         stamp={t('pp.stamp')}
         title={t('pp.h1')}
         sub={t('pp.sub')}
-        image="https://readdy.ai/api/search-image?query=Cinematic%20wide%20photograph%20of%20still%20dark%20teal%20water%20with%20soft%20reeds%20in%20the%20foreground%20at%20dusk%2C%20thin%20golden%20reflection%20on%20the%20surface%2C%20quiet%20minimal%20landscape%2C%20atmospheric%20haze%2C%20editorial%20photography&width=2000&height=1125&seq=page-privacy-hero-01&orientation=landscape"
+        image="https://images.pexels.com/photos/149465/pexels-photo-149465.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('pp.alt')}
       />
 

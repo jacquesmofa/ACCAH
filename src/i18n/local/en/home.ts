@@ -169,7 +169,7 @@ const home: Record<string, string> = {
   'form.vRequired': 'Please complete the required fields.',
   'form.vConsent': 'Please confirm that we may contact you.',
 
-  "hm.food.eyebrow": "Food security · For funders and partners",
+  "hm.food.eyebrow": "Ark Pantry · Food security for funders and partners",
   "hm.food.h": "A safe harbour starts with <em class=\"accent\">a full table.</em>",
   "hm.food.p": "No one can learn a new language, finish a credential or look for work on an empty stomach. Food access is the first rung on the ladder Ark of Hope builds with women, newcomers, families and persons with disabilities: we connect people to nourishing, culturally familiar food, then walk with them toward equity, opportunity and belonging.",
   "hm.food.s1t": "Identify",

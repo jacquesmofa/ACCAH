@@ -132,7 +132,7 @@ const home: Record<string, string> = {
   'form.vRequired': 'Veuillez remplir les champs obligatoires.',
   'form.vConsent': 'Veuillez confirmer que nous pouvons vous contacter.',
 
-  "hm.food.eyebrow": "Sécurité alimentaire · Bailleurs et partenaires",
+  "hm.food.eyebrow": "Ark Garde-manger · Sécurité alimentaire, bailleurs et partenaires",
   "hm.food.h": "Un havre sûr commence par <em class=\"accent\">une table garnie.</em>",
   "hm.food.p": "Personne ne peut apprendre une langue, terminer une reconnaissance de diplôme ou chercher un emploi le ventre vide. L’accès à la nourriture est le premier échelon de l’échelle que l’Arche de l’espoir bâtit avec les femmes, les nouveaux arrivants, les familles et les personnes en situation de handicap : nous les relions à une nourriture saine et culturellement familière, puis nous les accompagnons vers l’équité, l’emploi et l’appartenance.",
   "hm.food.s1t": "Repérer",
