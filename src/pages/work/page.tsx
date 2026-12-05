@@ -14,19 +14,19 @@ const AREAS = [
   },
   {
     n: 3,
-    src: 'https://images.pexels.com/photos/5306432/pexels-photo-5306432.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: 'https://images.pexels.com/photos/4262410/pexels-photo-4262410.jpeg?auto=compress&cs=tinysrgb&w=1600',
   },
   {
     n: 4,
-    src: 'https://images.pexels.com/photos/6592948/pexels-photo-6592948.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: 'https://images.pexels.com/photos/36812790/pexels-photo-36812790.jpeg?auto=compress&cs=tinysrgb&w=1600',
   },
   {
     n: 5,
-    src: 'https://images.pexels.com/photos/7221357/pexels-photo-7221357.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: 'https://images.pexels.com/photos/17010855/pexels-photo-17010855.jpeg?auto=compress&cs=tinysrgb&w=1600',
   },
   {
     n: 6,
-    src: 'https://images.pexels.com/photos/7495223/pexels-photo-7495223.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: 'https://images.pexels.com/photos/7446593/pexels-photo-7446593.jpeg?auto=compress&cs=tinysrgb&w=1600',
   },
 ];
 

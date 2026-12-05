@@ -14,7 +14,7 @@ export default function PartnersPage() {
         stamp={t('pt.stamp')}
         title={t('pt.h1')}
         sub={t('pt.sub')}
-        image="https://images.pexels.com/photos/7647927/pexels-photo-7647927.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="https://images.pexels.com/photos/1181422/pexels-photo-1181422.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('pt.alt')}
       >
         <a className="cta" href="#partner-form">{t('pt.cta')} <i className="ri-arrow-down-line"></i></a>

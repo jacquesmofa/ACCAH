@@ -11,7 +11,7 @@ export default function InvolvedPage() {
         stamp={t('iv.stamp')}
         title={t('iv.h1')}
         sub={t('iv.sub')}
-        image="https://images.pexels.com/photos/8033970/pexels-photo-8033970.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="https://images.pexels.com/photos/3894383/pexels-photo-3894383.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('iv.alt')}
       />
 

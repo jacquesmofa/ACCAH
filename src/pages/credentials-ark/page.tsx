@@ -14,7 +14,7 @@ export default function ArkPage() {
         tag={t('ar.badge')}
         title={t('ar.h1')}
         sub={t('ar.sub')}
-        image="https://images.pexels.com/photos/8154525/pexels-photo-8154525.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="https://images.pexels.com/photos/6192013/pexels-photo-6192013.jpeg?auto=compress&cs=tinysrgb&w=1600"
         alt={t('ar.alt')}
       >
         <Link className="cta" to="/get-involved#experience-form">{t('ar.cta1')} <i className="ri-arrow-right-line"></i></Link>
@@ -45,7 +45,7 @@ export default function ArkPage() {
           </div>
           <figure className="media-frame m-0" data-reveal>
             <img width={1200} height={900} alt={t('ar.alt2')} title={t('ar.a2')} loading="lazy" decoding="async"
-              src="https://images.pexels.com/photos/5990031/pexels-photo-5990031.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+              src="https://images.pexels.com/photos/1181524/pexels-photo-1181524.jpeg?auto=compress&cs=tinysrgb&w=1600" />
             <figcaption className="media-quote">{t('ar.a2')}</figcaption>
           </figure>
         </div>

@@ -59,7 +59,7 @@ export function AboutIntro() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('hm.about.alt')} title="African and Canadian Community Ark of Hope" loading="lazy" decoding="async"
-            src="https://images.pexels.com/photos/7491012/pexels-photo-7491012.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+            src="https://images.pexels.com/photos/3894375/pexels-photo-3894375.jpeg?auto=compress&cs=tinysrgb&w=1600" />
           <figcaption className="media-quote">{t('hm.about.cap')}</figcaption>
         </figure>
       </div>
@@ -187,7 +187,7 @@ export function ArkTeaser() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('ar.alt2')} title="The Credentials ARK" loading="lazy" decoding="async"
-            src="https://images.pexels.com/photos/8424584/pexels-photo-8424584.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+            src="https://images.pexels.com/photos/36409051/pexels-photo-36409051.jpeg?auto=compress&cs=tinysrgb&w=1600" />
           <figcaption className="media-quote">{t('ar.a2')}</figcaption>
         </figure>
       </div>
