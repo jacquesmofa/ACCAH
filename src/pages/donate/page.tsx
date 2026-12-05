@@ -33,7 +33,6 @@ export default function DonatePage() {
           </div>
           <div className="prose">
             <p data-reveal>{t('dn.why.p')}</p>
-            <p className="notice" data-reveal>{t('dn.tax.p')}</p>
             <p className="text-sm" data-reveal>{t('dn.tax.note')}</p>
           </div>
         </div>
@@ -68,7 +67,6 @@ export default function DonatePage() {
             <p className="eyebrow" data-reveal>{t('dn.form.eyebrow')}</p>
             <h2 className="sec mt-3" data-reveal>{t('dn.form.h')}</h2>
             <p className="lede mt-4" data-reveal>{t('dn.form.p')}</p>
-            <p className="notice mt-6" data-reveal>{t('dn.tax.p')}</p>
           </div>
           <div data-reveal>
             <ArkForm variant="donation" presetField="option" presetValue={preset} />

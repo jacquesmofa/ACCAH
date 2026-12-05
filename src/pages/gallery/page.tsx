@@ -15,7 +15,6 @@ export default function GalleryPage() {
         <div className="band-inner">
           <SiteGallery
             lang={lang}
-            note={t('gl.note')}
             theme={{ layout: 'editorial', ink: 'oklch(var(--foreground-950))', muted: 'oklch(var(--foreground-700))', accent: 'oklch(var(--primary-800))', accentInk: 'oklch(var(--background-50))', tabBg: 'oklch(var(--background-200))', radius: '2px' }}
           />
         </div>

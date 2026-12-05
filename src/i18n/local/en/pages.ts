@@ -80,7 +80,6 @@ const pages: Record<string, string> = {
   'ab.bi.p': 'We are committed to meaningful service and engagement in English and French. Our bilingual approach goes beyond translation. We seek the participation of Francophone community members and organizations in project design, advisory roles, delivery, evaluation and decision-making.',
   'ab.lead.eyebrow': 'Leadership',
   'ab.lead.h': 'Leadership',
-  'ab.lead.p': '[Board and team profiles: to be added]',
 
   /* ---------------- WORK ---------------- */
   'wk.stamp': 'Our Work',
@@ -89,7 +88,6 @@ const pages: Record<string, string> = {
   'wk.alt': 'A mother and daughter reading together beside a window at golden hour',
   'wk.areas.eyebrow': 'Areas of Focus',
   'wk.areas.h': 'Six areas that guide our programs and partnerships.',
-  'wk.pending': '[Program description: to be added]',
   'wk.a1t': 'Women’s Equality and Leadership',
   'wk.a2t': 'Newcomer and Racialized Professional Inclusion',
   'wk.a3t': 'Youth and Family Empowerment',
@@ -192,7 +190,6 @@ const pages: Record<string, string> = {
   'pt.w6': 'Contribute expertise, venues, technology or other in-kind resources.',
   'pt.w7': 'Support research, evaluation and knowledge sharing.',
   'pt.w8': 'Invest in sustainable community-led solutions.',
-  'pt.logos': '[Partner logos: to be added]',
   'pt.cta': 'Partner With Us',
   'pt.form.eyebrow': 'Partnership Inquiry',
   'pt.form.h': 'Partner With Us',
@@ -234,7 +231,6 @@ const pages: Record<string, string> = {
   'dn.cta': 'Continue to the donation interest form',
   'dn.tax.eyebrow': 'Tax Receipts',
   'dn.tax.h': 'Tax receipts',
-  'dn.tax.p': '[Tax-receipt information: to be confirmed].',
   'dn.tax.note': 'No tax receipt is promised until it is confirmed with you directly.',
   'dn.form.eyebrow': 'Donation Interest',
   'dn.form.h': 'Donation Interest',
@@ -247,10 +243,9 @@ const pages: Record<string, string> = {
   'gl.h1': 'Our community in pictures',
   'gl.sub': 'Moments from our programs and gatherings. Tap any picture to see it full size.',
   'gl.alt': 'Community members gathered around a table',
-  'gl.note': 'Some pictures are illustrations until our own photos are added.',
   'nw.stamp': 'News and Resources',
   'nw.h1': 'News and Resources',
-  'nw.sub': 'This section will share organizational updates, community opportunities, learning resources, project findings, bilingual publications, partner announcements and stories of change.',
+  "nw.sub": "Organizational updates, community opportunities, learning resources, project findings, bilingual publications, partner announcements and stories of change.",
   'nw.alt': 'Hands arranging printed resources on a table',
   'nw.filter.1': 'Organizational news',
   'nw.filter.2': 'Community opportunities',
@@ -259,8 +254,8 @@ const pages: Record<string, string> = {
   'nw.filter.5': 'Women’s leadership',
   'nw.filter.6': 'Bilingual resources',
   'nw.filter.7': 'Partner updates',
-  'nw.empty': 'Updates coming soon.',
-  'nw.note': 'Updates will be published in English and French as they become available.',
+  "nw.empty": "Want our updates and resources?",
+  "nw.note": "Write to us and we will share news, opportunities and publications with you in English or French.",
 
   /* ---------------- CONTACT ---------------- */
   'cn.stamp': 'Contact Us',
@@ -283,10 +278,6 @@ const pages: Record<string, string> = {
   'cn.details.address': 'Address',
   'cn.details.hours': 'Service hours',
   'cn.details.social': 'Social links',
-  'cn.details.phoneV': '[Phone: to be added]',
-  'cn.details.addressV': '[Mailing address: to be added]',
-  'cn.details.hoursV': '[Service hours: to be added]',
-  'cn.details.socialV': '[Social links: to be added]',
   'cn.form.eyebrow': 'Contact Form',
   'cn.form.h': 'Send us a message',
 
@@ -372,7 +363,6 @@ const pages: Record<string, string> = {
   "pa.note": "Pickup days, times and location are shared directly when you contact us.",
   "pa.photos.eyebrow": "At the pantry",
   "pa.photos.h": "Neighbours caring for neighbours.",
-  "pa.photos.note": "Photos are illustrative.",
   "pa.p1": "Volunteers sorting donated groceries",
   "pa.p2": "A volunteer carrying a box of food for delivery",
   "pa.p3": "Sharing a food package hand to hand",
@@ -400,6 +390,8 @@ const pages: Record<string, string> = {
   "pa.donate.p": "Please make sure food is unopened and within its date. Contact us to arrange a drop-off.",
   "pa.subject": "Ark Pantry",
   "hm.food.page": "Visit the Ark Pantry",
+  "hm.news.p": "Organizational updates, community opportunities, learning resources, project findings, bilingual publications, partner announcements and stories of change.",
+  "nw.cta": "Contact us",
 };
 
 export default pages;

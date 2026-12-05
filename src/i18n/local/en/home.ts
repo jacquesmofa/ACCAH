@@ -110,8 +110,7 @@ const home: Record<string, string> = {
 
   'hm.news.eyebrow': 'News and Resources',
   'hm.news.h': 'Updates, resources and <em class="accent">learning</em>.',
-  'hm.news.p': 'This section will share organizational updates, community opportunities, learning resources, project findings, bilingual publications, partner announcements and stories of change.',
-  'hm.news.note': 'Updates coming soon.',
+  "hm.news.p": "Organizational updates, community opportunities, learning resources, project findings, bilingual publications, partner announcements and stories of change.",
   'hm.news.cta': 'News and Resources',
   'hm.news.cta2': 'Contact us',
 
@@ -123,15 +122,10 @@ const home: Record<string, string> = {
   'ft.legal': 'Legal',
   'ft.privacy': 'Privacy',
   'ft.access': 'Accessibility',
-  'ft.phone': '[Phone: to be added]',
-  'ft.address': '[Mailing address: to be added]',
-  'ft.hours': '[Service hours: to be added]',
-  'ft.social': '[Social links: to be added]',
   'ft.rights': 'Copyright © African and Canadian Community Ark of Hope. All rights reserved.',
 
   'faq.eyebrow': 'Frequently Asked Questions',
   'faq.h': 'Questions, <em class="accent">answered</em>.',
-  'faq.pending': '[Answer: to be added]',
   'faq.q1': 'Who does the organization serve?',
   'faq.q2': 'Are services available in English and French?',
   'faq.q3': 'Is The Credentials ARK an employment-placement service?',

@@ -93,8 +93,8 @@ export default function AboutPage() {
       </section>
 
       <section className="band band-ink">
-        <div className="band-inner grid-two items-center">
-          <div>
+        <div className="band-inner">
+          <div className="max-w-3xl">
             <p className="eyebrow" data-reveal>{t('ab.bi.eyebrow')}</p>
             <h2 className="sec mt-3" data-reveal>{t('ab.bi.h')}</h2>
             <p className="lede mt-4" data-reveal>{t('ab.bi.p')}</p>
@@ -102,11 +102,6 @@ export default function AboutPage() {
               <Link className="cta" to="/contact">{t('pg.email')} <i className="ri-arrow-right-line"></i></Link>
               <Link className="cta cta-ghost" to="/accessibility">{t('ft.access')}</Link>
             </div>
-          </div>
-          <div className="tile !border-foreground-50/20" data-reveal>
-            <p className="eyebrow m-0">{t('ab.lead.eyebrow')}</p>
-            <h3>{t('ab.lead.h')}</h3>
-            <p className="italic">{t('ab.lead.p')}</p>
           </div>
         </div>
       </section>

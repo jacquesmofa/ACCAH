@@ -48,7 +48,6 @@ export default function PartnersPage() {
               </article>
             ))}
           </div>
-          <p className="notice mt-8" data-reveal>{t('pt.logos')}</p>
         </div>
       </section>
 

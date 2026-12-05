@@ -75,7 +75,7 @@ const en = {
       { id: "workshop", type: "workshop", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Empowerment and Leadership Skills Workshop", venue: "CWF Community Centre", action: "rsvp" },
       { id: "panel", type: "panel", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Women in Leadership Panel Discussion", venue: "Mississauga Central Library", action: "rsvp" },
     ],
-    tickets: "Buy Tickets", rsvp: "RSVP", soon: "More events coming soon.", modalTitle: "RSVP for", close: "Close",
+    tickets: "Buy Tickets", rsvp: "RSVP", soon: "", modalTitle: "RSVP for", close: "Close",
   },
   about: {
     stamp: "01 — About us", title: "Our legacy of [[leadership]].",
@@ -131,7 +131,7 @@ const en = {
   partners: {
     stamp: "01 — Our partners", title: "We achieve more [[together]].",
     sub: "Our partners help us open doors for women, youth and families across Mississauga and the Peel region.",
-    gridStamp: "02 — Working together", gridTitle: "Partners who [[open]] doors.", yourLogo: "Your logo here", logoNote: "[Logo: to be added]",
+    gridStamp: "02 — Working together", gridTitle: "Partners who [[open]] doors.", yourLogo: "Your logo here", logoNote: "",
     typesStamp: "03 — Ways to partner", typesTitle: "Three ways to [[stand]] with us.",
     types: [
       { t: "Program Sponsor", d: "Support a specific program such as CGIRLS, Shine Her Light or Youth Mentorship and help it reach more women and families.", icon: "ri-hand-heart-line" },
@@ -151,7 +151,7 @@ const en = {
     formStamp: "02 — Join our network", formTitle: "Serve where you feel [[empowered]].",
     donateStamp: "03 — Give", donateTitle: "Every gift helps her [[shine]].",
     donate: "Your support fuels mentorship, newcomer support, family counseling and leadership programs in Mississauga.",
-    receipt: "[Charitable receipt information: to be confirmed]",
+    receipt: "",
   },
   contact: {
     stamp: "01 — Contact", title: "Explore our services and [[get in touch]].",
@@ -170,7 +170,7 @@ const en = {
     mission: "Helping every woman and girl discover and claim her crown of worth.",
     quick: "Quick links", programs: "Programs", contact: "Contact",
     rights: "© 2026 Crowned Women and Family Community Services (CWFCS). All rights reserved.",
-    charity: "[Registered charity number: to be added]", line: "Every woman carries a [[light]].",
+    charity: "", line: "Every woman carries a [[light]].",
   },
   notFound: { title: "This door leads [[nowhere]].", sub: "The page you are looking for could not be found." },
   tagline: "Empowering Women. Strengthening Families. Building Community.",

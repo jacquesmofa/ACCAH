@@ -139,8 +139,7 @@ export function NewsTeaser() {
           <p className="lede mt-4" data-reveal>{t('hm.news.p')}</p>
         </div>
         <div data-reveal>
-          <p className="notice m-0">{t('hm.news.note')}</p>
-          <div className="link-row mt-6">
+          <div className="link-row">
             <Link className="cta" to="/news">{t('hm.news.cta')} <i className="ri-arrow-right-line"></i></Link>
             <Link className="cta-outline" to="/contact">{t('hm.news.cta2')}</Link>
           </div>

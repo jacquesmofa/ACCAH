@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import PageShell from '@/components/feature/PageShell';
 import PageHero from '@/components/base/PageHero';
@@ -7,7 +7,6 @@ const FILTERS = [1, 2, 3, 4, 5, 6, 7];
 
 export default function NewsPage() {
   const { t } = useTranslation();
-  const [active, setActive] = useState(0);
 
   return (
     <PageShell title={t('seo.news')} description={t('meta.news')} metaKey="news">
@@ -21,20 +20,18 @@ export default function NewsPage() {
 
       <section className="band band-light">
         <div className="band-inner">
-          <div className="filter-bar mb-9" role="group" aria-label={t('nw.stamp')} data-reveal>
-            <button type="button" className="filter-btn" data-active={active === 0} aria-pressed={active === 0}
-              onClick={() => setActive(0)}>{t('nw.stamp')}</button>
+          <ul className="tag-list" role="list" aria-label={t('nw.stamp')} data-reveal>
             {FILTERS.map((n) => (
-              <button key={n} type="button" className="filter-btn" data-active={active === n} aria-pressed={active === n}
-                onClick={() => setActive(n)}>{t(`nw.filter.${n}`)}</button>
+              <li key={n} className="filter-btn" data-active="false">{t(`nw.filter.${n}`)}</li>
             ))}
-          </div>
+          </ul>
 
-          <div className="empty-block min-h-[180px] items-center justify-center text-center" aria-live="polite">
+          <div className="empty-block mt-9 min-h-[180px] items-center justify-center text-center" data-reveal>
             <div>
-              <i className="ri-article-line text-3xl block mb-3 mx-auto opacity-70"></i>
-              <p className="m-0 text-base">{t('nw.empty')}</p>
+              <i className="ri-mail-send-line text-3xl block mb-3 mx-auto opacity-70" aria-hidden="true"></i>
+              <p className="m-0 text-base font-semibold">{t('nw.empty')}</p>
               <p className="m-0 mt-2 text-sm opacity-80">{t('nw.note')}</p>
+              <Link className="cta mt-5 inline-flex" to="/contact">{t('nw.cta')} <i className="ri-arrow-right-line"></i></Link>
             </div>
           </div>
         </div>

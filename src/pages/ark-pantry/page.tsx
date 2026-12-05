@@ -28,7 +28,7 @@ const HELP = [
 ];
 const pad = (n: number) => String(n).padStart(2, '0');
 
-/** Ark Pantry: the food bank and pantry. Photos are Pexels stock (illustrative), listed in PLACEHOLDERS.md. */
+/** Ark Pantry: the food bank and pantry. */
 export default function PantryPage() {
   const { t } = useTranslation();
   const email = t('site.email');
@@ -108,7 +108,6 @@ export default function PantryPage() {
               </li>
             ))}
           </ul>
-          <p className="notice mt-6">{t('pa.photos.note')}</p>
         </div>
       </section>
 

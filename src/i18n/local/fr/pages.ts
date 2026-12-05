@@ -80,7 +80,6 @@ const pages: Record<string, string> = {
   'ab.bi.p': 'Nous nous engageons à offrir des services et un dialogue significatifs en français et en anglais. Notre approche bilingue va au-delà de la traduction. Nous recherchons la participation des membres et des organismes francophones à la conception des projets, aux rôles consultatifs, à la prestation, à l’évaluation et à la prise de décision.',
   'ab.lead.eyebrow': 'Leadership',
   'ab.lead.h': 'Leadership',
-  'ab.lead.p': '[Profils du conseil d’administration et de l’équipe : à ajouter]',
 
   /* ---------------- NOTRE TRAVAIL ---------------- */
   'wk.stamp': 'Notre travail',
@@ -89,7 +88,6 @@ const pages: Record<string, string> = {
   'wk.alt': 'Une mère et sa fille lisant ensemble près d’une fenêtre à l’heure dorée',
   'wk.areas.eyebrow': 'Domaines d’intervention',
   'wk.areas.h': 'Six domaines qui orientent nos programmes et nos partenariats.',
-  'wk.pending': '[Description du programme : à ajouter]',
   'wk.a1t': 'Égalité et leadership des femmes',
   'wk.a2t': 'Inclusion des nouveaux arrivants et des professionnels racisés',
   'wk.a3t': 'Autonomisation des jeunes et des familles',
@@ -192,7 +190,6 @@ const pages: Record<string, string> = {
   'pt.w6': 'Contribuer par de l’expertise, des locaux, de la technologie ou d’autres ressources en nature.',
   'pt.w7': 'Soutenir la recherche, l’évaluation et le partage des connaissances.',
   'pt.w8': 'Investir dans des solutions durables menées par la communauté.',
-  'pt.logos': '[Logos des partenaires : à ajouter]',
   'pt.cta': 'Devenir partenaire',
   'pt.form.eyebrow': 'Demande de partenariat',
   'pt.form.h': 'Devenir partenaire',
@@ -234,7 +231,6 @@ const pages: Record<string, string> = {
   'dn.cta': 'Continuer vers le formulaire d’intérêt pour un don',
   'dn.tax.eyebrow': 'Reçus d’impôt',
   'dn.tax.h': 'Reçus d’impôt',
-  'dn.tax.p': '[Renseignements sur les reçus d’impôt : à confirmer].',
   'dn.tax.note': 'Aucun reçu d’impôt n’est promis tant qu’il n’a pas été confirmé avec vous directement.',
   'dn.form.eyebrow': 'Intérêt pour un don',
   'dn.form.h': 'Intérêt pour un don',
@@ -247,10 +243,9 @@ const pages: Record<string, string> = {
   'gl.h1': 'Notre communauté en images',
   'gl.sub': 'Des moments de nos programmes et de nos rencontres. Touchez une image pour l’agrandir.',
   'gl.alt': 'Membres de la communauté réunis autour d’une table',
-  'gl.note': 'Certaines images sont des illustrations en attendant nos propres photos.',
   'nw.stamp': 'Nouvelles et ressources',
   'nw.h1': 'Nouvelles et ressources',
-  'nw.sub': 'Cette section présentera les nouvelles de l’organisme, les occasions communautaires, les ressources d’apprentissage, les résultats de projets, les publications bilingues, les annonces de partenaires et les récits de changement.',
+  "nw.sub": "Les nouvelles de l’organisme, les occasions communautaires, les ressources d’apprentissage, les résultats de projets, les publications bilingues, les annonces de partenaires et les récits de changement.",
   'nw.alt': 'Des mains disposant des ressources imprimées sur une table',
   'nw.filter.1': 'Nouvelles de l’organisme',
   'nw.filter.2': 'Occasions communautaires',
@@ -259,8 +254,8 @@ const pages: Record<string, string> = {
   'nw.filter.5': 'Leadership des femmes',
   'nw.filter.6': 'Ressources bilingues',
   'nw.filter.7': 'Nouvelles des partenaires',
-  'nw.empty': 'Nouvelles à venir.',
-  'nw.note': 'Les nouvelles seront publiées en français et en anglais dès qu’elles seront disponibles.',
+  "nw.empty": "Vous souhaitez recevoir nos nouvelles et ressources ?",
+  "nw.note": "Écrivez-nous et nous vous transmettrons nouvelles, occasions et publications en français ou en anglais.",
 
   /* ---------------- CONTACT ---------------- */
   'cn.stamp': 'Nous joindre',
@@ -283,10 +278,6 @@ const pages: Record<string, string> = {
   'cn.details.address': 'Adresse',
   'cn.details.hours': 'Heures de service',
   'cn.details.social': 'Liens sociaux',
-  'cn.details.phoneV': '[Téléphone : à ajouter]',
-  'cn.details.addressV': '[Adresse postale : à ajouter]',
-  'cn.details.hoursV': '[Heures de service : à ajouter]',
-  'cn.details.socialV': '[Liens sociaux : à ajouter]',
   'cn.form.eyebrow': 'Formulaire de contact',
   'cn.form.h': 'Envoyez-nous un message',
 
@@ -372,7 +363,6 @@ const pages: Record<string, string> = {
   "pa.note": "Les jours, heures et lieu de cueillette vous sont communiqués directement lorsque vous nous contactez.",
   "pa.photos.eyebrow": "Au garde-manger",
   "pa.photos.h": "Des voisins qui prennent soin de leurs voisins.",
-  "pa.photos.note": "Photos à titre d’illustration.",
   "pa.p1": "Des bénévoles trient des dons",
   "pa.p2": "Un bénévole porte une boîte de denrées à livrer",
   "pa.p3": "Un colis alimentaire remis de main en main",
@@ -400,6 +390,8 @@ const pages: Record<string, string> = {
   "pa.donate.p": "Assurez-vous que les aliments sont non ouverts et non périmés. Contactez-nous pour organiser un dépôt.",
   "pa.subject": "Ark Garde-manger",
   "hm.food.page": "Découvrir l’Ark Garde-manger",
+  "hm.news.p": "Les nouvelles de l’organisme, les occasions communautaires, les ressources d’apprentissage, les résultats de projets, les publications bilingues, les annonces de partenaires et les récits de changement.",
+  "nw.cta": "Nous écrire",
 };
 
 export default pages;
