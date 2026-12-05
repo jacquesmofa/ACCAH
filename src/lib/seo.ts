@@ -12,6 +12,7 @@ export type PageKey =
   | 'about'
   | 'work'
   | 'ark'
+  | 'pantry'
   | 'impact'
   | 'partners'
   | 'involved'
@@ -44,6 +45,7 @@ export const ROUTE_PATHS: Record<PageKey, string> = {
   about: '/about',
   work: '/work',
   ark: '/credentials-ark',
+  pantry: '/ark-pantry',
   impact: '/impact',
   partners: '/partners',
   involved: '/get-involved',
@@ -62,6 +64,7 @@ export const NAV_ITEMS: { path: string; labelKey: string }[] = [
   { path: '/about', labelKey: 'nav.about' },
   { path: '/work', labelKey: 'nav.work' },
   { path: '/credentials-ark', labelKey: 'nav.ark' },
+  { path: '/ark-pantry', labelKey: 'nav.pantry' },
   { path: '/impact', labelKey: 'nav.impact' },
   { path: '/partners', labelKey: 'nav.partners' },
   { path: '/get-involved', labelKey: 'nav.involved' },
@@ -78,6 +81,7 @@ const OG = {
   about: card('about'),
   work: card('work'),
   ark: card('ark'),
+  pantry: 'https://images.pexels.com/photos/6995214/pexels-photo-6995214.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
   impact: card('impact'),
   partners: card('partners'),
   involved: card('involved'),
@@ -127,6 +131,11 @@ export const PAGE_META: Record<Lang, Record<PageKey, PageMeta>> = {
       'The Credentials ARK: Credential Recognition | Ark of Hope',
       'A systemic-change initiative addressing credential recognition, employment and leadership barriers facing newcomer and racialized professional women.',
       OG.ark,
+    ),
+    pantry: entry(
+      'Ark Pantry: Food Bank and Pantry | Ark of Hope',
+      'The Ark Pantry shares nourishing, culturally familiar food with families, seniors and newcomers, in English or French, and connects every visit to further support.',
+      OG.pantry,
     ),
     impact: entry(
       'Impact and Systems Change: How We Measure It | Ark of Hope',
@@ -200,6 +209,11 @@ export const PAGE_META: Record<Lang, Record<PageKey, PageMeta>> = {
       'L’ARK des titres de compétences | Arche de l’espoir',
       'Une initiative de changement systémique qui s’attaque à la reconnaissance des titres de compétences et aux obstacles à l’emploi et au leadership des femmes immigrantes et racisées.',
       OG.ark,
+    ),
+    pantry: entry(
+      'Ark Garde-manger : banque alimentaire | Arche de l’espoir',
+      'L’Ark Garde-manger offre une nourriture saine et culturellement familière aux familles, aux aînés et aux personnes nouvelles arrivantes, en français ou en anglais.',
+      OG.pantry,
     ),
     impact: entry(
       'Impact et changement systémique | Arche de l’espoir',

@@ -426,3 +426,12 @@ h2.sec { margin: 0; font-size: clamp(26px, 3.5vw, 46px); line-height: 1.06; lett
 .food-photos { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px; }
 .food-photos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; display: block; }
 @media (min-width: 900px) { .food-photos { grid-template-columns: 2fr 1fr 1fr; } .food-photos img:first-child { grid-row: span 2; aspect-ratio: auto; height: 100%; } }
+
+/* Ark Pantry photo grid */
+.pantry-grid { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: clamp(10px, 1.2vw, 16px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .pantry-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .pantry-grid .pantry-wide { grid-column: span 2; grid-row: span 2; } }
+.pantry-grid img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; display: block; }
+.pantry-grid .pantry-wide img { aspect-ratio: auto; min-height: 100%; }
+.pantry-grid figure { height: 100%; display: flex; flex-direction: column; }
+.pantry-grid .pantry-wide figure img { flex: 1; }
+.pantry-grid figcaption { margin-top: 8px; font-size: 13.5px; line-height: 1.45; color: color-mix(in srgb, currentColor 72%, transparent); }

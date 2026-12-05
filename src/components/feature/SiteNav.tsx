@@ -7,6 +7,7 @@ const LINKS = [
   { to: '/about', k: 'about' },
   { to: '/work', k: 'work' },
   { to: '/credentials-ark', k: 'ark' },
+  { to: '/ark-pantry', k: 'pantry' },
   { to: '/impact', k: 'impact' },
   { to: '/partners', k: 'partners' },
   { to: '/get-involved', k: 'involved' },

@@ -38,6 +38,13 @@
       "imageAlt": "The Credentials ARK: Credential Recognition | Ark of Hope"
     },
     {
+      "path": "/ark-pantry",
+      "title": "Ark Pantry: Food Bank and Pantry | Ark of Hope",
+      "description": "The Ark Pantry shares nourishing, culturally familiar food with families, seniors and newcomers, in English or French, and connects every visit to further support.",
+      "image": "https://images.pexels.com/photos/6995214/pexels-photo-6995214.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+      "imageAlt": "Volunteers sorting groceries at a community food pantry"
+    },
+    {
       "path": "/impact",
       "title": "Impact and Systems Change: How We Measure It | Ark of Hope",
       "description": "Why systems change matters, the six-step approach behind our work and the indicators we use to measure progress with community partners.",

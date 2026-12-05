@@ -7,6 +7,7 @@ const PRIMARY = [
   { to: '/', k: 'home' },
   { to: '/about', k: 'about' },
   { to: '/work', k: 'work' },
+  { to: '/ark-pantry', k: 'pantry' },
   { to: '/get-involved', k: 'involved' },
 ];
 const SECONDARY = [

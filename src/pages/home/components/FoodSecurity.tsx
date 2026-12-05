@@ -46,7 +46,8 @@ export default function FoodSecurity() {
             <h3 className="food-h3">{t('hm.food.giveH')}</h3>
             <ul className="food-ul">{[1, 2, 3, 4].map((n) => <li key={n}><i className="ri-checkbox-circle-line" aria-hidden="true"></i>{t(`hm.food.g${n}`)}</li>)}</ul>
             <div className="link-row mt-6">
-              <Link className="cta" to="/partners">{t('hm.food.cta')} <i className="ri-arrow-right-line"></i></Link>
+              <Link className="cta" to="/ark-pantry">{t('hm.food.page')} <i className="ri-arrow-right-line"></i></Link>
+              <Link className="cta-outline" to="/partners">{t('hm.food.cta')}</Link>
               <a className="cta-outline" href={`mailto:${email}?subject=${encodeURIComponent(t('hm.food.subject'))}`}>{t('hm.food.cta2')}</a>
             </div>
           </div>

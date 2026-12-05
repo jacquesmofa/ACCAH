@@ -41,3 +41,7 @@ Bilingual non-profit advancing equity, opportunity and belonging for women, newc
 - 59 Readdy AI placeholder image URLs (`readdy.ai/api/search-image`) are still in the code. Replace them with real photos and track the rest in `PLACEHOLDERS.md`.
 - Some forms post to Readdy's form service (`readdy.ai/api/form`). Move them to Web3Forms with the client's email (studio standard) and test that a message actually arrives.
 - Design overlap with other clients: Same font stack as Crowned and NNAYA (same Readdy template). Must diverge.
+
+## Ark Pantry (4 Dec 2026)
+- New page `/ark-pantry` (`src/pages/ark-pantry/page.tsx`, text `pa.*` in `src/i18n/local/{en,fr}/pages.ts`), in the menu, footer, seo.ts, seo.json and gallery album `ark-pantry`. Home food section links to it.
+- Photos are Pexels stock (illustrative, noted on the page). Pickup days, hours and location are not confirmed: the page asks people to contact us.

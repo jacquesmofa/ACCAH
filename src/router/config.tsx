@@ -4,6 +4,7 @@ import Home from "../pages/home/page";
 import AboutPage from "../pages/about/page";
 import WorkPage from "../pages/work/page";
 import ArkPage from "../pages/credentials-ark/page";
+import PantryPage from "../pages/ark-pantry/page";
 import ImpactPage from "../pages/impact/page";
 import PartnersPage from "../pages/partners/page";
 import InvolvedPage from "../pages/get-involved/page";
@@ -19,6 +20,7 @@ const routes: RouteObject[] = [
   { path: "/about", element: <AboutPage /> },
   { path: "/work", element: <WorkPage /> },
   { path: "/credentials-ark", element: <ArkPage /> },
+  { path: "/ark-pantry", element: <PantryPage /> },
   { path: "/impact", element: <ImpactPage /> },
   { path: "/partners", element: <PartnersPage /> },
   { path: "/get-involved", element: <InvolvedPage /> },

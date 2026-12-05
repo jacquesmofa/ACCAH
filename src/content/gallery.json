@@ -85,6 +85,41 @@
           "alt": "Hands arranging printed bilingual resources and booklets on a wooden community table"
         }
       ]
+    },
+    {
+      "slug": "ark-pantry",
+      "title": "Ark Pantry",
+      "description": "Food shared with dignity: sorting, packing, delivering and sitting down to a full table.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/6995214/pexels-photo-6995214.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "Volunteers sorting groceries at a community food pantry"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6590931/pexels-photo-6590931.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "A volunteer packing fresh fruit and vegetables into a box"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6995215/pexels-photo-6995215.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "Volunteers sorting donated groceries"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646943/pexels-photo-6646943.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "A volunteer carrying a box of food for delivery"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6995221/pexels-photo-6995221.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "Sharing a food package hand to hand"
+        },
+        {
+          "src": "https://images.pexels.com/photos/7156158/pexels-photo-7156158.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "Donations packed and ready"
+        },
+        {
+          "src": "https://images.pexels.com/photos/4262168/pexels-photo-4262168.jpeg?auto=compress&cs=tinysrgb&w=1600",
+          "alt": "A family sharing a meal at home"
+        }
+      ]
     }
   ]
 }
