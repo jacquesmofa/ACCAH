@@ -103,7 +103,6 @@ export default function PantryPage() {
               <li key={p.id} className={i === 0 ? 'pantry-wide' : ''} data-reveal>
                 <figure className="m-0">
                   <img src={px(p.id, i === 0 ? 1600 : 900)} alt={t(`pa.p${p.n}`)} loading="lazy" decoding="async" />
-                  <figcaption>{t(`pa.p${p.n}`)}</figcaption>
                 </figure>
               </li>
             ))}
