@@ -1,15 +1,7 @@
 {
- "/media/photos/stock-7925909.webp": {
-  "ok": true,
-  "w": 1067,
-  "h": 1600,
-  "sw": 667,
-  "from": 554632,
-  "bytes": 202694
- },
  "/media/video/film-chapter.mp4": {
   "ok": true,
   "from": 57725040,
-  "bytes": 4160206
+  "bytes": 9613613
  }
 }
