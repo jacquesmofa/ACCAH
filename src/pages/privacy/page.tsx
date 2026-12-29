@@ -11,7 +11,7 @@ export default function PrivacyPage() {
         stamp={t('pp.stamp')}
         title={t('pp.h1')}
         sub={t('pp.sub')}
-        image="https://images.pexels.com/photos/149465/pexels-photo-149465.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-149465.webp"
         alt={t('pp.alt')}
       />
 

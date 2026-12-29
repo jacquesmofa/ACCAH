@@ -14,7 +14,7 @@ export default function AboutPage() {
         stamp={t('ab.stamp')}
         title={t('ab.h1')}
         sub={t('ab.sub')}
-        image="https://images.pexels.com/photos/1181621/pexels-photo-1181621.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-1181621.webp"
         alt={t('ab.alt')}
       >
         <Link className="cta" to="/work">{t('nav.work')} <i className="ri-arrow-right-line"></i></Link>
@@ -35,7 +35,7 @@ export default function AboutPage() {
           </div>
           <figure className="media-frame m-0" data-reveal>
             <img width={1200} height={900} alt={t('ab.alt')} title="Ark of Hope community" loading="lazy" decoding="async"
-              src="https://images.pexels.com/photos/1181708/pexels-photo-1181708.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+              src="/media/photos/stock-1181708.webp" />
             <figcaption className="media-quote">{t('brand.full')}</figcaption>
           </figure>
         </div>

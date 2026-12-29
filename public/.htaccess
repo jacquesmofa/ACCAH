@@ -45,6 +45,10 @@ AddType application/manifest+json .webmanifest
 </IfModule>
 
 <IfModule mod_headers.c>
+  # Pictures and films are kept by the browser for a month, so the next pages open faster
+  <FilesMatch "\.(webp|avif|jpe?g|png|svg|ico|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
   # Safety: browsers must respect file types, other sites cannot frame our pages, and addresses are not leaked
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"

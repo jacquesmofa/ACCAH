@@ -59,7 +59,7 @@ export function AboutIntro() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('hm.about.alt')} title="African and Canadian Community Ark of Hope" loading="lazy" decoding="async"
-            src="https://images.pexels.com/photos/3894375/pexels-photo-3894375.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+            src="/media/photos/stock-3894375.webp" />
           <figcaption className="media-quote">{t('hm.about.cap')}</figcaption>
         </figure>
       </div>
@@ -186,7 +186,7 @@ export function ArkTeaser() {
         </div>
         <figure className="media-frame m-0" data-reveal>
           <img width={1200} height={900} alt={t('ar.alt2')} title="The Credentials ARK" loading="lazy" decoding="async"
-            src="https://images.pexels.com/photos/36409051/pexels-photo-36409051.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+            src="/media/photos/stock-36409051.webp" />
           <figcaption className="media-quote">{t('ar.a2')}</figcaption>
         </figure>
       </div>
@@ -200,7 +200,7 @@ export function ClosingCta() {
     <section className="panel" data-side="bottom" id="join">
       <img className="panel-bg" data-parallax="0.32" width={2400} height={1350} loading="lazy" decoding="async"
         alt="A lit community hall beside still water at blue hour" title="Join Ark of Hope"
-        src="https://images.pexels.com/photos/10111006/pexels-photo-10111006.jpeg?auto=compress&cs=tinysrgb&w=1600" />
+        src="/media/photos/stock-10111006.webp" />
       <div className="panel-veil"></div>
       <div className="panel-copy" data-parallax="-0.08">
         <p className="stamp" data-reveal>{t('hm.close.eyebrow')}</p>

@@ -14,7 +14,7 @@ export default function ImpactPage() {
         stamp={t('im.stamp')}
         title={t('im.h1')}
         sub={t('im.sub')}
-        image="https://images.pexels.com/photos/6248963/pexels-photo-6248963.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-6248963.webp"
         alt={t('im.alt')}
       >
         <Link className="cta" to="/work">{t('nav.work')} <i className="ri-arrow-right-line"></i></Link>

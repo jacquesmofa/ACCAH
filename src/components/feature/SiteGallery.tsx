@@ -22,11 +22,13 @@ export type GalleryTheme = {
 
 const albums = (gallery as { albums: Album[] }).albums;
 
-/** Ask Cloudinary for the right size; other picture links are used as they are. */
+/** Photos in this repository (public/media/photos/) have a small copy for tiles; Cloudinary links are sized; other links are used as they are. */
 export const sized = (url: string, w: number) =>
   url.includes('res.cloudinary.com') && url.includes('/upload/') && !/\/upload\/[a-z]_/.test(url)
     ? url.replace('/upload/', `/upload/c_limit,w_${w},q_auto,f_auto/`)
-    : url;
+    : /^\/media\/photos\/.+\.webp$/.test(url) && w <= 800
+      ? url.replace(/\.webp$/, '-sm.webp')
+      : url;
 
 export const galleryAlbums = albums;
 

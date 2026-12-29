@@ -81,7 +81,7 @@ const OG = {
   about: card('about'),
   work: card('work'),
   ark: card('ark'),
-  pantry: 'https://images.pexels.com/photos/6995214/pexels-photo-6995214.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  pantry: '/media/share/stock-6995214-1200x630.jpg',
   impact: card('impact'),
   partners: card('partners'),
   involved: card('involved'),

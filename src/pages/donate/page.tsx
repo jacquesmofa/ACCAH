@@ -19,7 +19,7 @@ export default function DonatePage() {
         stamp={t('dn.stamp')}
         title={t('dn.h1')}
         sub={t('dn.sub')}
-        image="https://images.pexels.com/photos/3894383/pexels-photo-3894383.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-3894383.webp"
         alt={t('dn.alt')}
       >
         <a className="cta" href="#donation-form">{t('dn.cta')} <i className="ri-arrow-down-line"></i></a>

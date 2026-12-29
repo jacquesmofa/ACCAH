@@ -11,7 +11,7 @@ export default function AccessibilityPage() {
         stamp={t('ac.stamp')}
         title={t('ac.h1')}
         sub={t('ac.sub')}
-        image="https://images.pexels.com/photos/149580/pexels-photo-149580.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-149580.webp"
         alt={t('ac.alt')}
       />
 

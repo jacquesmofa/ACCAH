@@ -14,7 +14,7 @@ export default function NewsPage() {
         stamp={t('nw.stamp')}
         title={t('nw.h1')}
         sub={t('nw.sub')}
-        image="https://images.pexels.com/photos/8439676/pexels-photo-8439676.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-8439676.webp"
         alt={t('nw.alt')}
       />
 

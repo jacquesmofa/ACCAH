@@ -30,7 +30,7 @@ export default function ContactPage() {
         tag={t('cn.lead')}
         title={t('cn.h1')}
         sub={t('cn.sub')}
-        image="https://images.pexels.com/photos/149549/pexels-photo-149549.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-149549.webp"
         alt={t('cn.alt')}
       >
         <a className="cta" href={`mailto:${FORM_EMAIL}`}>{t('form.email')} <i className="ri-mail-line"></i></a>

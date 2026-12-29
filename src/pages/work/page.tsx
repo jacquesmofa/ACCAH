@@ -6,27 +6,27 @@ import PageHero from '@/components/base/PageHero';
 const AREAS = [
   {
     n: 1,
-    src: 'https://images.pexels.com/photos/7446598/pexels-photo-7446598.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-7446598.webp',
   },
   {
     n: 2,
-    src: 'https://images.pexels.com/photos/36729614/pexels-photo-36729614.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-36729614.webp',
   },
   {
     n: 3,
-    src: 'https://images.pexels.com/photos/4262410/pexels-photo-4262410.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-4262410.webp',
   },
   {
     n: 4,
-    src: 'https://images.pexels.com/photos/36812790/pexels-photo-36812790.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-36812790.webp',
   },
   {
     n: 5,
-    src: 'https://images.pexels.com/photos/17010855/pexels-photo-17010855.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-17010855.webp',
   },
   {
     n: 6,
-    src: 'https://images.pexels.com/photos/7446593/pexels-photo-7446593.jpeg?auto=compress&cs=tinysrgb&w=1600',
+    src: '/media/photos/stock-7446593.webp',
   },
 ];
 
@@ -38,7 +38,7 @@ export default function WorkPage() {
         stamp={t('wk.stamp')}
         title={t('wk.h1')}
         sub={t('wk.sub')}
-        image="https://images.pexels.com/photos/6190148/pexels-photo-6190148.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        image="/media/photos/stock-6190148.webp"
         alt={t('wk.alt')}
       >
         <Link className="cta" to="/credentials-ark">{t('nav.ark')} <i className="ri-arrow-right-line"></i></Link>

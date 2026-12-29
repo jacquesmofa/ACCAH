@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import useFilm from '@/hooks/useFilm';
 
-const VIDEO = 'https://v3b.fal.media/files/b/0ab110d0/Pms3k2GHy3AnLSzIxRXlw_g5S4Qaal.mp4';
-const COVER = 'https://v3b.fal.media/files/b/0ab110a1/p6NTGc9zojDpJ_QZvcT2E_7MNMwPr2.jpg';
+const VIDEO = '/media/video/film-chapter.mp4';
+const COVER = '/media/photos/p6ntgc9zojdpj-qzvct2e-7mnmwpr2.webp';
 
 function Lines({ html, as, className }: { html: string; as: 'h1' | 'h2'; className?: string }) {
   const Tag = as;

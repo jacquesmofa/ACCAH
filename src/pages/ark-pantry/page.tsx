@@ -3,7 +3,8 @@ import { useTranslation } from 'react-i18next';
 import PageShell from '@/components/feature/PageShell';
 import PageHero from '@/components/base/PageHero';
 
-const px = (id: number, w = 1600) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+/** Photo of this repository: public/media/photos/, large copy or small one (up to 900 px). */
+const px = (id: number, w = 1600) => `/media/photos/stock-${id}${w <= 900 ? '-sm' : ''}.webp`;
 
 const HERO = 6995214;
 const WHY = 6590931;
