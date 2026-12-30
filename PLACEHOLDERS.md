@@ -18,3 +18,4 @@
 - Each focus area on Our Work now lists ACCAH's own program names (EN + FR, `wk.a1n`–`wk.a6n` in `src/i18n/local/*/pages.ts`): Anchor Women Leadership, Ark Tech Women, Ark Civic Leaders, The Credentials ARK, Ark Welcome, Ark Navigators, Ark Girls Rising, Open Deck, Ark Pantry, Calm Waters Wellness, Safe Harbour Seniors, Two Shores Festival. The home food section is now "Ark Pantry". Confirm leads and schedules before promoting dates.
 - `src/i18n/local/*/common.ts` still holds unused text copied from Crowned Women's template (CGIRLS, Shine Her Light, "CWFCS Mississauga"). Visitors never see it; remove it when the content moves to the editors.
 - 39 AI placeholder pictures replaced with free Pexels photos in North American settings (Lake Ontario and Mississauga shorelines for the calm-water pictures).
+- (30 Dec 2026) Removed from the text files: an invented team and testimonials left over from a template (never shown on the site).

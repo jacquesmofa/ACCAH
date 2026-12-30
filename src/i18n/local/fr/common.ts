@@ -54,11 +54,6 @@ const fr = {
     partnerLine: "En collaboration avec", partnerName: "Peel District School Board",
     contactStamp: "07 — Écrivez-nous", contactTitle: "Chaque femme porte une lumière.||Aidez-la à la faire [[briller]].",
   },
-  testimonials: [
-    { quote: "La formation en leadership de Crowned Women m’a donné les outils pour lancer ma propre entreprise et diriger avec assurance.", name: "Sarah M.", role: "Fondatrice" },
-    { quote: "En tant que nouvelle arrivante, je me suis sentie si bien accueillie et soutenue. Cette communauté est vraiment un deuxième foyer pour bien des familles.", name: "Maya L.", role: "Membre d’une famille" },
-    { quote: "Le programme de mentorat a changé ma vie. J’ai enfin trouvé une voie à suivre et une communauté qui croit en moi.", name: "Elena R.", role: "Mentore jeunesse" },
-  ],
   programs: [
     { title: "Counseling familial", summary: "Un counseling adapté aux cultures pour les femmes, les jeunes, les couples et les familles, dans un espace sûr.", desc: "Soutien en counseling adapté aux cultures pour les femmes, les jeunes, les couples et les familles qui vivent du stress, des difficultés relationnelles, des enjeux de bien-être émotionnel, des préoccupations liées à la dépendance ou des transitions de vie. Les services offrent un espace sûr et respectueux, avec des références vers d’autres ressources communautaires au besoin. Vous pouvez soumettre une demande d’accueil pour explorer le soutien offert et l’admissibilité.", tags: ["Femmes", "Jeunes", "Couples", "Familles"], icon: "ri-heart-2-line" },
     { title: "Mentorat jeunesse", summary: "Un mentorat structuré qui développe la confiance, le leadership et les compétences de vie des filles et des jeunes.", desc: "Mentorat structuré pour les filles et les jeunes, axé sur la confiance, le leadership, l’éducation, l’établissement d’objectifs, les compétences de vie et des liens communautaires positifs. Les participantes et participants sont jumelés à des mentors bienveillants et encouragés à développer des compétences pratiques et un fort sentiment de raison d’être. Les parents, tuteurs et jeunes peuvent remplir un formulaire d’intérêt pour connaître la disponibilité et l’inscription.", tags: ["Filles", "Jeunes", "Parents et tuteurs"], icon: "ri-seedling-line" },
@@ -94,12 +89,6 @@ const fr = {
       { t: "Leadership", d: "Notre mission est de développer les compétences en leadership et les occasions économiques afin que les femmes puissent provoquer le changement et bâtir des communautés résilientes." },
       { t: "Communauté", d: "Nous renforçons les familles et les communautés grâce à des soutiens adaptés aux cultures, à la défense des droits et au mentorat qui comblent les écarts et favorisent la croissance collective." },
       { t: "Autonomisation", d: "En offrant l’accès à l’éducation et au perfectionnement, nous aidons les femmes à surmonter les obstacles sociaux et économiques et à atteindre une autonomie durable." },
-    ],
-    teamStamp: "05 — Notre équipe de direction", teamTitle: "Les femmes [[derrière]] la mission.",
-    team: [
-      { name: "Sarah Jenkins", role: "Fondatrice et directrice générale" },
-      { name: "Elena Rodriguez", role: "Directrice des programmes" },
-      { name: "Marcia Chen", role: "Intervenante communautaire" },
     ],
     serveStamp: "06 — Qui nous servons", serveTitle: "Des portes ouvertes pour [[chaque]] génération.",
     serve: ["Femmes", "Filles et jeunes", "Familles", "Nouveaux arrivants"],

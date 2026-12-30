@@ -54,11 +54,6 @@ const en = {
     partnerLine: "Working together with", partnerName: "Peel District School Board",
     contactStamp: "07 — Get in touch", contactTitle: "Every woman carries a light.||Help her [[shine]] it.",
   },
-  testimonials: [
-    { quote: "The leadership training at Crowned Women gave me the tools to start my own business and lead with confidence.", name: "Sarah M.", role: "Founder" },
-    { quote: "As a newcomer, I felt so welcomed and supported. This community is truly a second home for many families.", name: "Maya L.", role: "Family Member" },
-    { quote: "The mentorship program changed my life. I finally found a path forward and a community that believes in me.", name: "Elena R.", role: "Youth Mentor" },
-  ],
   programs: [
     { title: "Family Counseling", summary: "Culturally responsive counseling for women, youth, couples and families in a safe, respectful space.", desc: "Culturally responsive counseling support for women, youth, couples, and families navigating stress, relationships, emotional well-being, addiction-related concerns, and life transitions. Services are designed to provide a safe, respectful space with referrals to additional community resources when needed. Visitors can submit an intake request to explore available support and eligibility.", tags: ["Women", "Youth", "Couples", "Families"], icon: "ri-heart-2-line" },
     { title: "Youth Mentorship", summary: "Structured mentorship building confidence, leadership, goal setting and life skills for girls and youth.", desc: "Structured mentorship for girls and youth focused on confidence, leadership, education, goal setting, life skills, and positive community connections. Participants are matched with supportive mentors and encouraged to build practical skills and a strong sense of purpose. Parents, guardians, and youth can submit an interest form to learn about program availability and enrollment.", tags: ["Girls", "Youth", "Parents & guardians"], icon: "ri-seedling-line" },
@@ -94,12 +89,6 @@ const en = {
       { t: "Leadership", d: "Our mission is to cultivate leadership skills and economic opportunities, ensuring that women are equipped to drive change and build resilient communities." },
       { t: "Community", d: "We strengthen families and communities through culturally responsive supports, advocacy, and mentorship that bridges gaps and fosters collective growth." },
       { t: "Empowerment", d: "By providing access to education and skills development, we empower women to overcome social and economic barriers and achieve lasting independence." },
-    ],
-    teamStamp: "05 — Our leadership team", teamTitle: "The women [[behind]] the mission.",
-    team: [
-      { name: "Sarah Jenkins", role: "Founder & Executive Director" },
-      { name: "Elena Rodriguez", role: "Program Director" },
-      { name: "Marcia Chen", role: "Community Advocate" },
     ],
     serveStamp: "06 — Who we serve", serveTitle: "Open doors for [[every]] generation.",
     serve: ["Women", "Girls & Youth", "Families", "Newcomers"],
